@@ -495,9 +495,16 @@ footer nav, .redes{
 /* titulo y materias con FLEX */
 .portfolio-titulo .contenedor{
     display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
-    gap: 32px;
+    align-items: center;
+    gap: 48px;
+}
+
+.foto-perfil{
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex: none;
 }
 
 .portfolio-datos h2{
@@ -514,6 +521,26 @@ footer nav, .redes{
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
+    margin-top: 16px;
+}
+
+/* motivaciones y trabajos */
+.motivaciones h2, .trabajos h2{
+    margin-bottom: 24px;
+}
+
+.motivaciones p{
+    max-width: 760px;
+    font-size: 1.1rem;
+    margin-bottom: 16px;
+}
+
+.motivaciones, .trabajos{
+    padding-top: 0;
+}
+
+.trabajos .etiqueta{
+    align-self: flex-start;
 }
 
 .proyectos{
